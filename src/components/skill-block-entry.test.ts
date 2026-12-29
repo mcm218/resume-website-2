@@ -4,7 +4,7 @@ import { resume } from '@/data/resume';
 
 describe('skillBlockEntryName', () => {
   it('prefers the registry display name when the entry names a skill', () => {
-    expect(skillBlockEntryName({ title: 'Node.js', skill: 'nodejs', level: 8 })).toBe('NodeJS');
+    expect(skillBlockEntryName({ title: 'NodeJS', skill: 'nodejs', level: 8 })).toBe('Node.js');
     expect(skillBlockEntryName({ title: 'HTML5', skill: 'html', level: 9 })).toBe('HTML');
   });
 

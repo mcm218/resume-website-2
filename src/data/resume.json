@@ -25,24 +25,24 @@
           "start": "2023-01",
           "end": null,
           "skills": [
-            "angular",
-            "html",
-            "css",
-            "javascript",
             "typescript",
-            "nodejs",
             "react",
+            "nextjs",
+            "nodejs",
+            "mongodb",
             "elasticsearch",
+            "rabbitmq",
+            "angular",
             "react-native",
-            "rabbitmq"
+            "javascript",
+            "html",
+            "css"
           ],
           "notes": [
-            "Worked on web client built with Angular.JS, mobile client built with React Native, and Node.JS with MongoDB/RabbitMQ microservices",
-            "Created notification service to handle sending notifications to email, push, SMS, and Slack",
-            "Redesigned web and mobile deliverable submission system for athletes to submit Social Media posts, files, and analytics",
-            "Helped with training new developers and bringing them up to speed on the company’s platforms and microservices",
-            "Coordinated refactoring of aging Angular.JS architecture to improve developer’s efficiency",
-            "Lead push to optimize performance and improve results of complex ElasticSearch queries and created resources to teach other developers ElasticSearch"
+            "Built an AI-assisted search tool that finds athletes and creators who fit a brand’s campaign brief, gathering candidates from Instagram, TikTok, YouTube, and our own database, then scoring each one against the brief",
+            "Led the move of the brand and athlete dashboards from AngularJS to Next.js, after moving public pages and brand onboarding",
+            "Built an automated reporting pipeline that collects influencer posts, uses AI to classify and summarize them, and produces a finished slide deck",
+            "Built an AI agent that researches athletes online to fill in missing profile details, with confidence checks before a change is applied"
           ]
         },
         {
@@ -60,7 +60,7 @@
             "typescript"
           ],
           "notes": [
-            "Lead the design and development of client's global OAuth architecture across multiple Salesforce Experience sites creating a single user experience",
+            "Led the design and development of client's global OAuth architecture across multiple Salesforce Experience sites creating a single user experience",
             "Worked with a client to create a developer portal allowing customers to learn and test the client's APIs through their Salesforce Experience site"
           ]
         },
@@ -80,12 +80,11 @@
             "typescript"
           ],
           "notes": [
-            "Lead the Android development for a client's Xamarin mobile app and released the app to both iOS and Android platforms within 6 months",
+            "Led the Android development for a client's Xamarin mobile app and released the app to both iOS and Android platforms within 6 months",
             "Supervised and taught Xamarin and C# to interns throughout their onboarding process",
             "Coordinated with testers to resolve defects for apps, closing 100+ issues",
-            "Supervised and taught Xamarin and C# to interns throughout their onboarding process",
             "Responded to user reviews and bug reports, boosting individual ratings by 3.6 stars on average",
-            "Built an in-house desktop app, using JS and Electron, for processing ICRE files improving developers efficiency"
+            "Built an in-house desktop app, using JS and Electron, for processing ICRE files improving developers' efficiency"
           ]
         }
       ]
@@ -100,7 +99,7 @@
             "cplusplus"
           ],
           "notes": [
-            "Lead the development of the computer vision system for recognizing the chess pieces and the board",
+            "Led the development of the computer vision system for recognizing the chess pieces and the board",
             "Worked with one developer to design the system for controlling the motors used to move the grabber, similar to systems used in 3D printers"
           ]
         },
@@ -135,8 +134,8 @@
           ],
           "notes": [
             "Ludum Dare 54 - Theme: \"Limited Space\" - This game jam was a fun challenge where I created 'Acid Prototype Racer,' a high-speed racing game set in a neon-lit, psychedelic asteroid field. Players navigate a spacecraft through dynamic obstacles. The project emphasized modular design, allowing me to reutilize components for future development. The game was well-received for its vibrant aesthetics and arcade-like gameplay. I'm currently exploring the possibility of further development and refining the game's mechanics for a broader release.",
-            "Ludum Dare 51 - Theme: \" Every 10 Seconds\" - Third game jam overall and the first one I did solo. For this entry, I decided to make a top down game where you played as a vampire who had to suck blood every 10 seconds to stay alive. The twist was that you had to pickpocket your victim and check their blood donor card to ensure they had a compatitible blood type. Overall, I was happy with this game jam and how it turned out. Currently working on a mobile version of the game to release on both Andorid and iOS.",
-            "GMTK 2022 - Theme: \"Roll of the Dice \" - My second game jam and again I was the lead programmer and project lead. This time, we had a group with more writing experience, so we wanted to lean into that with a visual novel that follows a chimp trying to escape a jungle science facility. Unfortunately, we ended up not having enough time so we didn't have as many random encounters and the overall combat was weak.",
+            "Ludum Dare 51 - Theme: \"Every 10 Seconds\" - Third game jam overall and the first one I did solo. For this entry, I decided to make a top down game where you played as a vampire who had to suck blood every 10 seconds to stay alive. The twist was that you had to pickpocket your victim and check their blood donor card to ensure they had a compatible blood type. Overall, I was happy with this game jam and how it turned out. Currently working on a mobile version of the game to release on both Android and iOS.",
+            "GMTK 2022 - Theme: \"Roll of the Dice\" - My second game jam and again I was the lead programmer and project lead. This time, we had a group with more writing experience, so we wanted to lean into that with a visual novel that follows a chimp trying to escape a jungle science facility. Unfortunately, we ended up not having enough time so we didn't have as many random encounters and the overall combat was weak.",
             "Ludum Dare 50 - Theme: \"Delay the Inevitable\" - This was my first game jam ever. I was lead programmer and project lead working with a group of friends. We made a tower defense style game where you had to protect your son's sand castle from the ocean until mom returned with the camera."
           ],
           "links": [
@@ -145,7 +144,7 @@
               "url": "https://ldjam.com/events/ludum-dare/54/acid-prototype-racer"
             },
             {
-              "label": "Ludum Dare 51 - Theme: \" Every 10 Seconds\"",
+              "label": "Ludum Dare 51 - Theme: \"Every 10 Seconds\"",
               "url": "https://ldjam.com/events/ludum-dare/51/thirsty-vampire"
             },
             {
@@ -177,12 +176,12 @@
       "title": "Languages",
       "skills": [
         {
-          "title": "Typescript",
+          "title": "TypeScript",
           "level": 8,
           "skill": "typescript"
         },
         {
-          "title": "Javascript",
+          "title": "JavaScript",
           "level": 8,
           "skill": "javascript"
         },
@@ -235,9 +234,19 @@
           "skill": "react"
         },
         {
+          "title": "Next.js",
+          "level": 7,
+          "skill": "nextjs"
+        },
+        {
           "title": "Node.js",
           "level": 8,
           "skill": "nodejs"
+        },
+        {
+          "title": "MongoDB",
+          "level": 7,
+          "skill": "mongodb"
         },
         {
           "title": "Unity",
@@ -245,7 +254,7 @@
           "skill": "unity"
         },
         {
-          "title": "TailwindCSS",
+          "title": "Tailwind CSS",
           "level": 6
         },
         {
@@ -258,7 +267,7 @@
           "skill": "react-native"
         },
         {
-          "title": "ElasticSearch",
+          "title": "Elasticsearch",
           "level": 5,
           "skill": "elasticsearch"
         }
