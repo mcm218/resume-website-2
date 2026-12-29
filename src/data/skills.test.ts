@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { SKILL_IDS, SKILLS } from './skills';
 
 describe('skill registry', () => {
-  it('has the 18 skills, each with a name and icon', () => {
-    expect(SKILL_IDS).toHaveLength(18);
+  it('has the 20 skills, each with a name and icon', () => {
+    expect(SKILL_IDS).toHaveLength(20);
     for (const id of SKILL_IDS) {
       expect(SKILLS[id].name).toBeTruthy();
       expect(SKILLS[id].icon).toBeTruthy();

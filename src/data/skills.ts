@@ -2,6 +2,8 @@
 export const SKILL_IDS = [
   'csharp',
   'unity',
+  'godot',
+  'blender',
   'xamarin',
   'salesforce',
   'angular',
@@ -27,6 +29,8 @@ export type Skill = { name: string; icon: string };
 export const SKILLS = {
   csharp: { name: 'C#', icon: 'csharp' },
   unity: { name: 'Unity', icon: 'unity' },
+  godot: { name: 'Godot', icon: 'godotengine' },
+  blender: { name: 'Blender', icon: 'blender' },
   xamarin: { name: 'Xamarin', icon: 'xamarin' },
   salesforce: { name: 'Salesforce', icon: 'salesforce' },
   angular: { name: 'Angular', icon: 'angular' },
