@@ -234,9 +234,19 @@
           "skill": "react"
         },
         {
+          "title": "Next.js",
+          "level": 7,
+          "skill": "nextjs"
+        },
+        {
           "title": "Node.js",
           "level": 8,
           "skill": "nodejs"
+        },
+        {
+          "title": "MongoDB",
+          "level": 7,
+          "skill": "mongodb"
         },
         {
           "title": "Unity",
