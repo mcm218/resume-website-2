@@ -58,8 +58,10 @@ export function FilterToolbar() {
     // the left-4 inset), leaving exactly the 1.25rem handle on screen — a fixed
     // offset left the handle unreachable on phones, the one viewport where
     // collapsed is the default.
+    // From md up the bar starts under the resting header (9rem) instead of
+    // centring, so it does not cover the title. Below that the name can wrap.
     <div
-      className={`fixed top-1/2 left-4 z-10 flex -translate-y-1/2 transition-transform duration-250 ease-in-out ${
+      className={`fixed top-1/2 left-4 z-10 flex -translate-y-1/2 transition-transform md:top-40 md:translate-y-0 duration-250 ease-in-out ${
         expanded ? 'translate-x-0' : 'translate-x-[calc(-100%+1.25rem-1rem)]'
       }`}
     >
@@ -67,7 +69,7 @@ export function FilterToolbar() {
         id="skill-filter"
         aria-label="Filter experience by skill"
         inert={!expanded}
-        className="flex max-h-[80vh] flex-col items-center gap-2.5 overflow-y-scroll rounded-[10px] bg-black/70 px-2.5 py-5 [scrollbar-width:none] max-[600px]:bg-black"
+        className="flex max-h-[80vh] md:max-h-[calc(100vh-11rem)] flex-col items-center gap-2.5 overflow-y-scroll rounded-[10px] bg-black/70 px-2.5 py-5 [scrollbar-width:none] max-[600px]:bg-black"
       >
         {SKILL_IDS.map((id) => (
           <li key={id}>
