@@ -15,12 +15,14 @@ src/data/
 
 ## Skill registry (`skills.ts`)
 
-The 16 skills from the old bitmask plus Next.js and MongoDB; all are filterable in the toolbar.
+The 16 skills from the old bitmask plus Next.js, MongoDB, Godot and Blender; all are filterable in the toolbar.
 
 | id | name | icon |
 |---|---|---|
 | `csharp` | C# | svg `csharp` |
 | `unity` | Unity | svg `unity` |
+| `godot` | Godot | svg `godotengine` |
+| `blender` | Blender | svg `blender` |
 | `xamarin` | Xamarin | svg `xamarin` |
 | `salesforce` | Salesforce | svg `salesforce` |
 | `angular` | Angular | svg `angular` |
@@ -41,7 +43,7 @@ The 16 skills from the old bitmask plus Next.js and MongoDB; all are filterable 
 Icons are hand-extracted inline SVG components keyed by icon id (no FontAwesome runtime).
 
 ```ts
-export const SKILL_IDS = ['csharp','unity','xamarin','salesforce','angular','html','css',
+export const SKILL_IDS = ['csharp','unity','godot','blender','xamarin','salesforce','angular','html','css',
   'javascript','typescript','nodejs','mongodb','react','nextjs','flutter','cplusplus','elasticsearch',
   'react-native','rabbitmq'] as const;
 export type SkillId = (typeof SKILL_IDS)[number];

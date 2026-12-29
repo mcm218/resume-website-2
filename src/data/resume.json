@@ -129,26 +129,38 @@
         {
           "role": "Game Jams",
           "skills": [
-            "csharp",
-            "unity"
+            "godot",
+            "blender",
+            "unity",
+            "csharp"
           ],
           "notes": [
-            "Ludum Dare 54 - Theme: \"Limited Space\" - This game jam was a fun challenge where I created 'Acid Prototype Racer,' a high-speed racing game set in a neon-lit, psychedelic asteroid field. Players navigate a spacecraft through dynamic obstacles. The project emphasized modular design, allowing me to reutilize components for future development. The game was well-received for its vibrant aesthetics and arcade-like gameplay. I'm currently exploring the possibility of further development and refining the game's mechanics for a broader release.",
-            "Ludum Dare 51 - Theme: \"Every 10 Seconds\" - Third game jam overall and the first one I did solo. For this entry, I decided to make a top down game where you played as a vampire who had to suck blood every 10 seconds to stay alive. The twist was that you had to pickpocket your victim and check their blood donor card to ensure they had a compatible blood type. Overall, I was happy with this game jam and how it turned out. Currently working on a mobile version of the game to release on both Android and iOS.",
-            "GMTK 2022 - Theme: \"Roll of the Dice\" - My second game jam and again I was the lead programmer and project lead. This time, we had a group with more writing experience, so we wanted to lean into that with a visual novel that follows a chimp trying to escape a jungle science facility. Unfortunately, we ended up not having enough time so we didn't have as many random encounters and the overall combat was weak.",
-            "Ludum Dare 50 - Theme: \"Delay the Inevitable\" - This was my first game jam ever. I was lead programmer and project lead working with a group of friends. We made a tower defense style game where you had to protect your son's sand castle from the ocean until mom returned with the camera."
+            "The Sturdy Goblin (Ludum Dare 60, 2026) - Solo rhythm game made in Godot, with 3D models and animation made in Blender. Placed 40th in Humor out of 735 jam entries",
+            "Slumlock the NEET Summoner (Ludum Dare 55, 2024) - Point-and-click survival game made in Unity by a team of five. Placed 24th in Humor out of 1,679 jam entries",
+            "Acid Prototype Racer (Ludum Dare 54, 2023) - High-speed racing game set in a neon asteroid field, built from reusable parts",
+            "Thirsty Vampire (Ludum Dare 51, 2022) - First solo jam game: a top-down game about a vampire who has to check a victim's blood type before biting",
+            "GMTK Game Jam 2022 - Visual novel about a chimp escaping a jungle science facility. Lead programmer and project lead",
+            "I was Reincarnated as a Middle Aged Dad Protecting his Son's Sand Castle (Ludum Dare 50, 2022) - Tower defense game about holding back the tide. Lead programmer and project lead"
           ],
           "links": [
             {
-              "label": "Ludum Dare 54 - Theme: \"Limited Space\"",
+              "label": "The Sturdy Goblin",
+              "url": "https://ldjam.com/events/ludum-dare/60/the-sturdy-goblin"
+            },
+            {
+              "label": "Slumlock the NEET Summoner",
+              "url": "https://ldjam.com/events/ludum-dare/55/slumlock-the-neet-summoner"
+            },
+            {
+              "label": "Acid Prototype Racer",
               "url": "https://ldjam.com/events/ludum-dare/54/acid-prototype-racer"
             },
             {
-              "label": "Ludum Dare 51 - Theme: \"Every 10 Seconds\"",
+              "label": "Thirsty Vampire",
               "url": "https://ldjam.com/events/ludum-dare/51/thirsty-vampire"
             },
             {
-              "label": "Ludum Dare 50 - Theme: \"Delay the Inevitable\"",
+              "label": "Reincarnated Dad",
               "url": "https://ldjam.com/events/ludum-dare/50/i-was-reincarnated-as-a-middle-aged-dad-protecting-his-sons-sand-castle"
             }
           ]

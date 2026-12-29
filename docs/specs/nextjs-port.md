@@ -41,7 +41,7 @@ Deleted: `src/` (Angular), `api/`, `angular.json`, `karma.conf.js`, all `tsconfi
 
 ## Data
 
-Schema per [docs/specs/resume-schema.md](./resume-schema.md): 18-skill string-id registry,
+Schema per [docs/specs/resume-schema.md](./resume-schema.md): 20-skill string-id registry,
 zod-validated `resume.json` parsed at import (`resume.ts`), `YYYY-MM` dates with `end: null` = Present,
 document-order items, plain-text notes, optional `links`, skill blocks with `level` 1–10.
 `src/assets/me.json` is hand-converted once (the prototype's `proto/src/data/resume.json` is that
@@ -64,7 +64,7 @@ Server components except the toolbar. Order inside `<main class="relative isolat
    phone `<img>` q55, `sizes="100vw"`, `fetchPriority="high"`, `loading="eager"`, **no** `preload`.
    `next.config.ts`: `images.formats ['image/avif','image/webp']`, `images.qualities [55,60,75]`.
 3. Mobile gradient underlay: pure CSS `h-svh` div, `sm:hidden` (replaces the `screen.availHeight` JS).
-4. `FilterToolbar` (client island): `useState<Set<SkillId>>`, 18 `<button aria-pressed>` chips using sprite
+4. `FilterToolbar` (client island): `useState<Set<SkillId>>`, 20 `<button aria-pressed>` chips using sprite
    icons, collapse handle with `aria-expanded`; collapsed by default below 600px, via
    `useSyncExternalStore` over a media query rather than `setState` in an effect (the React compiler
    lint rejects that, and it cascades a render). Collapsing slides the list out by its own width
