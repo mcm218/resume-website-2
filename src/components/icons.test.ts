@@ -5,8 +5,8 @@ import { HAND_ICONS } from './icons.hand';
 import { SKILL_IDS, SKILLS } from '@/data/skills';
 
 describe('icon registry', () => {
-  it('defines all 21 icons', () => {
-    expect(ICON_IDS).toHaveLength(21);
+  it('defines all 23 icons', () => {
+    expect(ICON_IDS).toHaveLength(23);
   });
 
   it('defines each icon exactly once — the two sources never collide', () => {

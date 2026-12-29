@@ -15,7 +15,7 @@ src/data/
 
 ## Skill registry (`skills.ts`)
 
-All 16 skills from the old bitmask; all are filterable in the toolbar.
+The 16 skills from the old bitmask plus Next.js and MongoDB; all are filterable in the toolbar.
 
 | id | name | icon |
 |---|---|---|
@@ -28,11 +28,13 @@ All 16 skills from the old bitmask; all are filterable in the toolbar.
 | `css` | CSS | svg `css3` |
 | `javascript` | JavaScript | svg `js` |
 | `typescript` | TypeScript | svg `typescript` |
-| `nodejs` | NodeJS | svg `node` |
+| `nodejs` | Node.js | svg `node` |
+| `mongodb` | MongoDB | svg `mongodb` |
 | `react` | React | svg `react` |
+| `nextjs` | Next.js | svg `nextdotjs` |
 | `flutter` | Flutter | svg `flutter` |
 | `cplusplus` | C/C++ | svg `cplusplus` |
-| `elasticsearch` | ElasticSearch | svg `elasticsearch` |
+| `elasticsearch` | Elasticsearch | svg `elasticsearch` |
 | `react-native` | React Native | svg `reactnative` |
 | `rabbitmq` | RabbitMQ | svg `rabbitmq` |
 
@@ -40,7 +42,7 @@ Icons are hand-extracted inline SVG components keyed by icon id (no FontAwesome 
 
 ```ts
 export const SKILL_IDS = ['csharp','unity','xamarin','salesforce','angular','html','css',
-  'javascript','typescript','nodejs','react','flutter','cplusplus','elasticsearch',
+  'javascript','typescript','nodejs','mongodb','react','nextjs','flutter','cplusplus','elasticsearch',
   'react-native','rabbitmq'] as const;
 export type SkillId = (typeof SKILL_IDS)[number];
 export const SKILLS: Record<SkillId, { name: string; icon: string }> = { /* table above */ };
